@@ -14,3 +14,7 @@ As a competitive player, I would like to be able to destroy my opponent's ships 
 **Story:** Feedback
 
 As a casual player, I would like to know which actions are valid and which are invalid so I don't have to remember everything in my head. 
+***
+**Story:** GUI
+
+As a visual player, I would like to see the game unfold in a graphical way so that I can better immerse myself in the battle.
