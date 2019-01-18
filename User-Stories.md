@@ -1,5 +1,3 @@
-# User Stories
-
 **Story:** AI
 
 As a person who likes to game alone, I would like to be able to play against the computer so that I can play battleships solo.
