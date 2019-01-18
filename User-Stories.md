@@ -18,3 +18,7 @@ As a casual player, I would like to know which actions are valid and which are i
 **Story:** GUI
 
 As a visual player, I would like to see the game unfold in a graphical way so that I can better immerse myself in the battle.
+***
+**Story:** Multiple Ship
+
+As a strategic player, I hope that ships can have different types so that tactical arrangements can be more diverse.
