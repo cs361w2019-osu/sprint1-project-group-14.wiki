@@ -21,4 +21,4 @@ As a visual player, I would like to see the game unfold in a graphical way so th
 ***
 **Story:** Multiple Ship
 
-As a strategic player, I hope that ships can have different types so that tactical arrangements can be more diverse.
+As a strategic player, I would like to have different types of ships so that tactical arrangements can be more diverse.
