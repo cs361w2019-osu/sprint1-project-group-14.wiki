@@ -25,12 +25,15 @@ As a strategic player, I would like to have different types of ships so that tac
 ***
 
 **Story:** Offense Feedback
+
 As an offensive player, I would like to know the status of my attack so that I can know whether I hit the opponent's ship or not.
 ***
 
 **Story:** Defense Feedback
-As a defending player, I would like to know if my ships were hit or sunk, so that I can know if I am winning or losing.
+
+As a defending player, I would like to know if my ships were hit or sunk so that I can know if I am winning or losing.
 ***
 
 **Story:** End Result
-As a player, I would like to have a conclusive ending to the game, so that I can find out the who was the winner.
+
+As a player, I would like to have a conclusive ending to the game so that I can find out the who was the winner.
