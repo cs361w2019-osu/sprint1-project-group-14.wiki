@@ -13,7 +13,7 @@ As a strategic player, I would like to be able to place my ships anywhere I want
 As a strategic player, I would like to have different types of ships so that tactical arrangements can be more diverse.
 
 ***
-**Story:** Destroying Ships
+**Story:** Attacking Ships
 
 As a competitive player, I would like to be able to destroy my opponent's ships so that I can win the game.
 
