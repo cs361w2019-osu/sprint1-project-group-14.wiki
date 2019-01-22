@@ -9,4 +9,5 @@ For Sprint 1, the acceptance criteria include implementing:
 - [x] an AI opponent
 - [x] attacking
 - [x] a victory/lose condition
+
 as to ensure a functional basic Battleship game.
