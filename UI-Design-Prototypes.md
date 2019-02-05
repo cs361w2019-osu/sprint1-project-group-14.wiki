@@ -24,3 +24,11 @@
 ![](https://i.jpg.dog/img/45350c53d9ca0c8cc3fd8af03ebd0e3d.jpg)
 ### Design 3:
 ![](https://i.jpg.dog/img/011eafdf6fdef2095ccd60351c6a019f.jpg)
+
+## Yuchen Wen
+### Design 1:
+[[images/DesignYuchen1.png]]
+### Design 2:
+[[images/DesignYuchen2.png]]
+### Design 3:
+[[images/DesignYuchen3.png]]
