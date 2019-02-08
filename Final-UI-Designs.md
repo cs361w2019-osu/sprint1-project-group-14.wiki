@@ -16,7 +16,15 @@ The ideas from the original [[designs prototypes|UI-Design-Prototypes]] were mer
 - **Memorability:** The user may forget which board belongs to which player. To combat that, the boards will be labeled. Furthermore, the board on which action is not expected will be left grayed out, to indicate that no action is required.
 - **Errors:** If the user attempts to attack an already attacked square, they will be alerted, as the action is inefficient, and wastes a turn. 
 - **Satisfaction:** Whenever a ship is hit or sunk, it will be given a different color. This should make the player feel like they are coming closer to accomplishing their goal and winning the game. Additionally, the player will be rewarded with a winner status upon victory.
+
 [[images/DesignFinalMiddle.png]]
 
 ## Error
+
+- **Learnability:** Not applicable. The error page informs the user of the error in plain English.
+- **Efficiency:** The design uses well visible labels to efficiently convey the warnings.
+- **Memorability:** Not applicable. There isn't anything that needs to be remembered. The design simply displays the error that the user committed.
+- **Errors:**  The user will not be allowed to make an invalid action. The flashing error signals will be displayed whenever errors are made.
+- **Satisfaction:** The errors are not made to provide satisfaction per se, but they make sure the user isn't aimlessly clicking, and gets appropriate feedback from the program even when an invalid action is made.
+
 [[images/DesignFinalError.png]]
