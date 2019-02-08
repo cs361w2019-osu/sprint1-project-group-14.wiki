@@ -3,8 +3,16 @@ The top 3 design ideas from the original [[designs prototypes|UI-Design-Prototyp
 
 ### Top three original designs:
 - Andrew Quach: Design 1
+
+We chose this design because the status bar allows for flexibility in conveying information to the user, improving learnability. The status bar can be used to convey what the player should do (placing/attacking), what actions are invalid (error reporting), and who won. This design also provided a good separation between the player and the opponent, providing good memorability.
+
 - Yuchen Wen: Design 1
+
+This design was chosen for its attack status reporting at the bottom. Showing the user what their attack did or did not do allows us to up the impact of each turn. The satisfaction of knowing your attack sunk an opponent ship can be pronounced with strong colors in the attack status box.
+
 - Stan Lyakhov: Design 2
+
+The layout was the strong point of this design. Having the ships next to the gameboard provides a more unified feel. The ships can clearly be tied to a player, meaning it can serve as a visual cue to what ships the player has left (e.g. make the sunk ships red).
 
 ## Blank
 - **Learnability:** The status page gives directions, telling the player to place the ships on the board.
