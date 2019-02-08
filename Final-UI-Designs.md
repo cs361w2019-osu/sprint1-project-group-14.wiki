@@ -1,4 +1,10 @@
-The ideas from the original [[designs prototypes|UI-Design-Prototypes]] were merged together to create a final design consisting of three versions: **Blank**, **Middle**, and **Error**. These designs are used for the UI of the Battleships game.
+The top 3 design ideas from the original [[designs prototypes|UI-Design-Prototypes]] were merged together to create a final design consisting of three versions: **Blank**, **Middle**, and **Error**. These designs are used for the UI of the Battleships game. 
+
+
+### Top three original designs:
+- Andrew Quach: Design 1
+- Yuchen Wen: Design 1
+- Stan Lyakhov: Design 2
 
 ## Blank
 - **Learnability:** The status page gives directions, telling the player to place the ships on the board.
