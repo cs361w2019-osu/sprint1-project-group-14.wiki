@@ -21,7 +21,7 @@ The layout was the strong point of this design. Having the ships next to the gam
 - **Errors:** The designs will disallow and alert the user if they perform and illegal actions that can break the game (e.g. placing ships out of bounds of the board).
 - **Satisfaction:** The design relies on a simple interface to deliver satisfaction. In the implementation, changing colors upon user action will be used to reinforce that feeling.
 
-[[images/DesignFinalStart.png]]
+[[images/FinalBlankPaper.png]]
 
 ## Middle
 
@@ -31,7 +31,7 @@ The layout was the strong point of this design. Having the ships next to the gam
 - **Errors:** If the user attempts to attack an already attacked square, they will be alerted, as the action is inefficient, and wastes a turn. 
 - **Satisfaction:** Whenever a ship is hit or sunk, it will be given a different color. This should make the player feel like they are coming closer to accomplishing their goal and winning the game. Additionally, the player will be rewarded with a winner status upon victory.
 
-[[images/DesignFinalMiddle.png]]
+[[images/FinalMiddlePaper.png]]
 
 ## Error
 
@@ -41,4 +41,4 @@ The layout was the strong point of this design. Having the ships next to the gam
 - **Errors:**  The user will not be allowed to make an invalid action. The flashing error signals will be displayed whenever errors are made.
 - **Satisfaction:** The errors are not made to provide satisfaction per se, but they make sure the user isn't aimlessly clicking, and gets appropriate feedback from the program even when an invalid action is made.
 
-[[images/DesignFinalError.png]]
+[[images/FinalErrorPaper.png]]
