@@ -19,11 +19,11 @@
 
 ## Feng Liang
 ### Design 1:
-![](https://i.jpg.dog/img/49401dae81a7a81ea09355e7b521b317.jpg)
+![](https://i.loli.net/2019/02/08/5c5d1058e87ac.jpg)
 ### Design 2:
-![](https://i.jpg.dog/img/45350c53d9ca0c8cc3fd8af03ebd0e3d.jpg)
+![](https://i.loli.net/2019/02/08/5c5d10592e06a.jpg)
 ### Design 3:
-![](https://i.jpg.dog/img/011eafdf6fdef2095ccd60351c6a019f.jpg)
+![](https://i.loli.net/2019/02/08/5c5d10595bd93.jpg)
 
 ## Yuchen Wen
 ### Design 1:
