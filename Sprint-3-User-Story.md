@@ -1,18 +1,18 @@
-As a bored player, I want to see extra gameplay mechanics that add variety to the game so that the game no longer gets boring after a few matches.
+**Story:** Sonar Pulse
 
-***
+As a player who dislikes guessing, I want there to be a sonar pulse ability that lets you reveal a portion of the opponents board so that I can ignore areas which don't contain enemy ships.
 
-The proposed features to make the game less boring are to add a "sonar pulse" ability that allows a player to reveal a portion of the opponents board, and an armored "captain's quarters". The captain quarters can take two hits before being destroyed, but the entire ship is sunk after its destruction.
+**Conversation:** 
 
-The story will be considered complete once both the sonar pulse and captain's quarters have been implemented. This means added into the backend of the game and integrated into the UI. The user will then be able to interact with the new skill and receive appropriate feedback when the sonar pulse is activated or the captain's quarters are hit.
+After the a player sinks their first ship, the player should gain two charges of the sonar pulse ability, which can be used on the player's turn instead of an attack. A sonar pulse can be activated on any tile on the board, and it should reveal the location of all enemy ship tiles within a small area. The revealed tiles from the pulse should persist between players' turns.
 
-As a player, I want to have a button that we can use the sonar, and then I can get if the ship within the sonar area.
+**Confirmation:**
 
-***
+If an opponent's ship has no yet been sunk, the use of sonar pulse should fail.
+If a player sinks a opponent's ship and uses sonar pulse twice, sonar pulse should fail for the rest of the game.
+If a player uses sonar pulse on an opponent's board after sinking a ship, the location of ships in an area should be revealed.
 
-The feature can give the game more way to player, the "sonar pluse" button cloud be actived after the player hit a ship, it can let the player more likely to continue the games. Much more, it can let the game more easily and have the clearer. Not only check and check.
-
-This story complete, we will test it with the sonar and check if the sonar is working and return the right data to the user, and if the user can according the result of the sonar hit the ships
+**Estimated:** 1.5 hours
 
 ***
 
