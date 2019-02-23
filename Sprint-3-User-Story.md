@@ -4,7 +4,7 @@ As a player who dislikes guessing, I want there to be a sonar pulse ability that
 
 **Conversation:** 
 
-After the a player sinks their first ship, the player should gain two charges of the sonar pulse ability, which can be used on the player's turn instead of an attack. A sonar pulse can be activated on any tile on the board, and it should reveal the location of all enemy ship tiles within a small area. The revealed tiles from the pulse should persist between players' turns.
+After the a player sinks their first ship, the player should gain two charges of the sonar pulse ability, which can be used on the player's turn instead of an attack. A sonar pulse can be activated on any tile on the board, and it should reveal the location of all enemy ship tiles within a small area. The revealed tiles from the pulse should persist between players' turns. All the rest of the tiles within the range of the sonar pulse that do not contain any ships will be left at their previous state (not marked in any way).
 
 **Confirmation:**
 
