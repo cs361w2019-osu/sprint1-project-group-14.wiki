@@ -43,3 +43,20 @@ By attacking the third part on the battleship twice, the battleship should be su
 Attacking an armored part should result in a miss until the part is destroyed (in which case it is a hit/surrender depending on the game state).
 
 **Estimated:** 2 hours
+
+***
+
+**Story:** Sonar Pulse animation
+
+As a skilled player, I want there to be a sonar pulse deployment animation that show the effect of diffusion sonar area range so that I can more intuitive to see the sonar pulse range.
+
+**Conversation:**
+
+When player deiced use sonar pulse and player's mouse move over to the opponent's grid, there should be a mask shows the sonar range. The scope of the sonar pulse should surround the cell currently placed by the user's mouse.
+
+**Confirmation:**
+
+If the player mouse enters the opponent's grid when the sonar is enabled, the scope of the sonar will be displayed centered on the mouse.
+If the player's mouse moves out of the opponent's grid, the scope of the sonar disappears.
+
+**Estimated:** 1.5 hours
