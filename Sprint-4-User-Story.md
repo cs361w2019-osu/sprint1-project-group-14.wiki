@@ -34,3 +34,19 @@ The UI reflects the new ship available.
 **Estimated:** 1 hour
 
 ***
+
+**Story:** Submerging
+
+As a player who enjoys strategic depth, I want the submarine to be able to be placed at a lower depth so I can have more variety in ship placement.
+
+**Conversation:** 
+The submarine can be placed at 0-depth (default being 1-depth). 0-depth ships cannot be sunk by the default weapons. The submarine can also be placed at 1-depth if the user so wishes.
+
+**Confirmation:**
+The submarine can be placed submerged (0-depth).
+The submarine can be placed unsubmerged (1-depth).
+There is a button that controls the depth placement.
+The default weapon cannot sink 0-depth ships.
+Submerged ships can be on the same square as unsubmerged ships.
+
+**Estimated:** 2 hour
