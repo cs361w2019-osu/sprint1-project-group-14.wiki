@@ -50,3 +50,19 @@ If an opponent's submarine is hit by a regular weapon, it is does not take a hit
 If an opponent's submarine is hit by a space laser, it does take a single hit of damage.
 
 **Estimated:** 1 hour
+
+***
+
+**Story:** Fleet Movement
+
+As a player who enjoys dynamic gameplay, I want there to be an option to move the fleet mid-battle, so that I can adjust the position of my ships to take more favorable strategic position.
+
+**Conversation:** 
+After a player sinks two of the opponent's ships, they should gain an ability to move their fleet twice in one of the four cardinal directions. All the ships that have not yet been sunk will move in that direction. Ships cannot go out of bounds of the board or collide.
+
+**Confirmation:**
+The player cannot move their fleet before sinking two opponent ships.
+After sinking two ships, the player can move their fleet either to the north, south, east, or west.
+Ships can not go out of bounds with this movement and can not collide with each other.
+
+**Estimated:** 2.5 hour
