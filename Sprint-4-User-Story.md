@@ -64,5 +64,6 @@ After a player sinks two of the opponent's ships, they should gain an ability to
 The player cannot move their fleet before sinking two opponent ships.
 After sinking two ships, the player can move their fleet either to the north, south, east, or west.
 Ships can not go out of bounds with this movement and can not collide with each other.
+A fleet move does not cost the player a turn.
 
 **Estimated:** 2.5 hour
